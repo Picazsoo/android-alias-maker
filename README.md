@@ -57,6 +57,12 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - The alias icon is a snapshot of the target's icon at creation time and doesn't follow themed icons; recreate the alias to refresh it.
 - Each alias counts as a separate installed app.
 
+## Disclaimer and contributing
+
+This is a personal hobby project, provided as is, with no warranty or guarantees of any kind: no promise that it works on your device or launcher, that it stays compatible with future Android or One UI versions, or that it will be maintained or supported. Use it at your own risk. It installs small generated apps on your device, so understand what it does (see above) before using it.
+
+Forking, issues and pull requests are very welcome. If you want to take the idea further or fix something, please go ahead.
+
 ## License
 
 [MIT](LICENSE)
