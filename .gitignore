@@ -1,0 +1,9 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+
+# Signing key used for the generated alias APKs: generate your own (see README)
+app/src/main/assets/alias.p12
