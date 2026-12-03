@@ -8,6 +8,10 @@ A small Android app that creates custom-named copies ("aliases") of other instal
 |---|---|
 | ![Alias list](docs/screenshot-list.png) | ![New alias dialog](docs/screenshot-create.png) |
 
+## Why I made this
+
+Many apps don't include the company name in their own name. The Sennheiser app is just "SmartControlPlus" and the UniCredit banking app is just "Smart Banking". In a long app drawer sorted by name they are hard to find if you remember the brand and not the app's title, and that adds friction every time you want to open them. With Alias Maker I can give them the name I actually look for ("Sennheiser SmartControlPlus", "Unicredit Smart Banking") so they sit where I expect them in the launcher's alphabetical list. The screenshots below show exactly these two examples.
+
 ## Why not just activity-aliases?
 
 Android only allows `<activity-alias>` entries declared in the manifest at build time, and their labels can't change at runtime. Pinned shortcuts can be created on demand, but they live on the home screen and not in the app drawer. So Alias Maker takes a different route: **every alias is a tiny real app** generated and installed on the device.
@@ -52,3 +56,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - Samsung Auto Blocker or Play Protect may block or warn about the self-signed stub APKs.
 - The alias icon is a snapshot of the target's icon at creation time and doesn't follow themed icons; recreate the alias to refresh it.
 - Each alias counts as a separate installed app.
+
+## License
+
+[MIT](LICENSE)
