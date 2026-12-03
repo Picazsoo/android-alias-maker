@@ -9,6 +9,8 @@
 
     <application
         android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
         android:label="Alias Maker"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity

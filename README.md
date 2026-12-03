@@ -1,5 +1,7 @@
 # Alias Maker
 
+<p align="center"><img src="docs/artwork/mascot.png" alt="Alias Maker mascot" width="200"></p>
+
 A small Android app that creates custom-named copies ("aliases") of other installed apps. Each alias appears in the launcher's app list (tested concept for Samsung One UI) with a name you choose, the target app's icon and an optional shortcut-arrow badge, and simply opens the original app when tapped.
 
 | Alias list | New alias |
